@@ -12,6 +12,7 @@ dependencies = [
     "langchain>=1.5.2",
     "langchain-core>=1.8.5",
     "langchain-openai>=1.8.5",
+    "load-dotenv>=0.1.0",
     "openai>=3.61.0",
 ]
 
